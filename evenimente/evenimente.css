@@ -4,20 +4,20 @@
 
 /* Cardurile adăugate de JavaScript trec pe rândul următor, nu ies din pagină */
 .card-container {
-  flex-wrap: wrap;
+    flex-wrap: wrap;
 }
 
 /* Clase pe care JavaScript le pune și le scoate cu classList (sesiunea 17) */
 .epuizat {
-  opacity: 0.45;
+    opacity: 0.45;
 }
 
 .epuizat h3 {
-  text-decoration: line-through;
+    text-decoration: line-through;
 }
 
 .recomandat {
-  border: 2px solid #fc397d;
+    border: 2px solid #fc397d;
 }
 
 /* ==========================================================================
@@ -28,37 +28,145 @@
 
 /* Rândul cu butoanele Editează și Șterge, la baza cardului */
 .card-actions {
-  display: flex;
-  gap: 8px;
-  margin-top: 4px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
 }
 
 .btn-edit,
 .btn-delete {
-  flex: 1;
-  padding: 6px 10px;
-  border-radius: 6px;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
+    flex: 1;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
 }
 
 .btn-edit {
-  background-color: #eff6ff;
-  color: #2563eb;
-  border: 1px solid #bfdbfe;
+    background-color: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
 }
 
 .btn-delete {
-  background-color: #fff1f2;
-  color: #e11d48;
-  border: 1px solid #fecdd3;
+    background-color: #fff1f2;
+    color: #e11d48;
+    border: 1px solid #fecdd3;
 }
 
 /* Câmpul care apare în card când editezi un eveniment */
 .card-input {
-  padding: 6px 10px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-  font-size: 14px;
+    padding: 6px 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+#buton-tema {
+    background-color: #eff6ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    padding: 6px 10px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#buton-tema:hover {
+    background-color: #bfdbfe;
+    color: #2563eb;
+}
+
+
+.intunecat {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat h2 {
+    color: #f7fafc;
+}
+
+.intunecat p {
+    color: #f7fafc;
+}
+
+.intunecat .card {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat .card h3 {
+    color: #f7fafc;
+}
+
+.intunecat .card p {
+    color: #f7fafc;
+}
+
+.intunecat .card-actions {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat .card-actions .btn-edit {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat .card-actions .btn-delete {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat #buton-tema {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat #buton-tema:hover {
+    background-color: #f7fafc;
+    color: #1a202c;
+}
+
+.intunecat .header {
+    background-color: #1a202c;
+    color: #f7fafc;
+}
+
+.intunecat .header .logo {
+    color: #f7fafc;
+}
+
+.intunecat .header .nav-list {
+    color: #f7fafc;
+}
+
+.intunecat .signup-form {
+    background-color: #1a202c;
+    color: #f7fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.intunecat .signup-form .form-input {
+    background-color: #7a8db1;
+    color: #f7fafc;
+}
+
+.intunecat .signup-form .btn-submit {
+    background-color: #1a202c;
+    color: #f7fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
 }

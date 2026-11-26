@@ -165,6 +165,7 @@ console.log(citit5.nume);
      ar primi id-uri deja folosite. */
 
 console.log("--- Exercițiul 6 ---");
+
 let evenimente = [
   { id: 1, nume: "Hackathon", locuri: 20, pret: 90 },
   { id: 2, nume: "Workshop CSS", locuri: 0, pret: 40 },
@@ -177,6 +178,12 @@ const camp = document.querySelector("#input-eveniment");
 const descriere = document.querySelector("#descriere");
 const contor = document.querySelector("#contor");
 const butonAdauga = document.querySelector("#buton-adauga");
+
+function salveazaInBrowser() {
+  const date = { evenimente: evenimente, urmatorulId: urmatorulId };
+  const text = JSON.stringify(date);
+  localStorage.setItem("campusHub", text);
+}
 
 function creeazaButon(text, clasa, actiune, id, laClick) {
   const buton = document.createElement("button");
@@ -332,6 +339,17 @@ randeaza();
 
 console.log("--- Exercițiul 7 ---");
 
+function incarcaDinBrowser() {
+  const text = localStorage.getItem("campusHub");
+  if (text === null) return;
+  const date = JSON.parse(text);
+  evenimente = date.evenimente;
+  urmatorulId = date.urmatorulId;
+  randeaza();
+}
+
+incarcaDinBrowser();
+
 /* ===== Exercițiul 8 · SINGUR · 2 min · Ciorna se șterge =====
    CE FACI: După ce adaugi un eveniment, ciorna din câmp nu mai trebuie păstrată în dulap.
    PAȘI:
@@ -351,6 +369,11 @@ console.log("--- Exercițiul 7 ---");
      ciorna se șterge la fiecare încărcare a paginii, nu la click pe „Adaugă”. */
 
 console.log("--- Exercițiul 8 ---");
+
+butonAdauga.addEventListener("click", () => {
+  localStorage.removeItem("ciorna");
+});
+butonAdauga.addEventListener("click", adauga);
 
 /* ===== Exercițiul 9 · GHIDAT · 21 min · Temă luminoasă și întunecată, cu Copilot =====
    CE FACI: Un buton comută pagina între tema luminoasă și cea întunecată, iar alegerea
@@ -400,6 +423,16 @@ console.log("--- Exercițiul 8 ---");
      fără să ștergi rândul tema: rămâne alegerea salvată. */
 
 console.log("--- Exercițiul 9 ---");
+
+function comutaTema() {
+  document.body.classList.toggle("intunecat");
+  localStorage.setItem(
+    "tema",
+    document.body.classList.contains("intunecat") ? "intunecat" : "luminos",
+  );
+}
+const butonTema = document.querySelector("#buton-tema");
+butonTema.addEventListener("click", comutaTema);
 
 /* ===== TEMĂ DE ACASĂ · Campus Hub își amintește rezervările =====
    CE FACI: Pagina ține minte, cât timp tab-ul e deschis, ultimul eveniment rezervat, iar în
