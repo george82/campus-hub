@@ -7,7 +7,6 @@
 // Obiectele au nume proprii numerotate (workshop3, meetup4 ...), deci nu comentezi nimic după ce termini.
 // Output arată o linie de titlu pentru fiecare exercițiu.
 
-
 /* ===== Exercițiul 1 · GHIDAT · 5 min · Prima clasă: Eveniment =====
    CE FACI: Campus Hub are multe evenimente cu aceleași câmpuri. Scrii planul o singură
      dată, ca o clasă, și faci din el primul eveniment.
@@ -31,6 +30,17 @@
 
 console.log("--- Exercițiul 1 ---");
 
+class Eveniment {
+  constructor(nume, locuri, pret) {
+    this.nume = nume;
+    this.locuri = locuri;
+    this.pret = pret;
+  }
+}
+const hack = new Eveniment("Hackathon", 20, 90);
+console.log("Eveniment: " + hack.nume);
+console.log("Locuri: " + hack.locuri);
+console.log("Pret: " + hack.pret);
 
 /* ===== Exercițiul 2 · SINGUR · 3 min · Clasa Resursa =====
    CE FACI: Campus Hub are și resurse (articole, pdf-uri). Scrie singur o clasă pentru ele.
@@ -50,7 +60,6 @@ console.log("--- Exercițiul 1 ---");
 
 console.log("--- Exercițiul 2 ---");
 
-
 /* ===== Exercițiul 3 · GHIDAT · 5 min · Prima funcție din clasă: afiseaza() =====
    CE FACI: Un obiect știe și să facă lucruri. Îl înveți să se afișeze singur, cu o funcție.
    PAȘI:
@@ -69,7 +78,6 @@ console.log("--- Exercițiul 2 ---");
 
 console.log("--- Exercițiul 3 ---");
 
-
 /* ===== Exercițiul 4 · SINGUR · 1 min · Funcția rezerva() =====
    CE FACI: Adaugă a doua funcție în clasă, cea care scade un loc.
    PAȘI:
@@ -86,7 +94,6 @@ console.log("--- Exercițiul 3 ---");
      locuri în afara clasei și dă eroare. */
 
 console.log("--- Exercițiul 4 ---");
-
 
 /* ===== Exercițiul 5 · SINGUR · 3 min · Funcția incearcaRezervare() =====
    CE FACI: O funcție poate și decide: rezervă doar dacă mai sunt locuri.
@@ -107,7 +114,6 @@ console.log("--- Exercițiul 4 ---");
 
 console.log("--- Exercițiul 5 ---");
 
-
 /* ===== Exercițiul 6 · GHIDAT · 5 min · Funcție cu parametru și return: total() =====
    CE FACI: O funcție din clasă poate primi o valoare și poate întoarce un rezultat, ca
      funcțiile din sesiunea 14.
@@ -125,7 +131,6 @@ console.log("--- Exercițiul 5 ---");
      Output arată Total 3 bilete: undefined. */
 
 console.log("--- Exercițiul 6 ---");
-
 
 /* ===== Exercițiul 7 · GHIDAT · 4 min · Data Hackathonului, cu new Date() =====
    CE FACI: Campus Hub arată când începe Hackathonul. Faci un obiect Date și îi citești
@@ -158,7 +163,6 @@ console.log("--- Exercițiul 6 ---");
 
 console.log("--- Exercițiul 7 ---");
 
-
 /* ===== Exercițiul 8 · SINGUR · 1 min · Ora de start de la server =====
    CE FACI: Serverul Campus Hub trimite startul Workshop-ului ca număr de secunde. Îl faci
      oră.
@@ -182,7 +186,6 @@ console.log("--- Exercițiul 7 ---");
 console.log("--- Exercițiul 8 ---");
 const startSec8 = 1796457600;
 
-
 /* ===== Exercițiul 9 · SINGUR · 1 min · Rezervări până cu 2 zile înainte =====
    CE FACI: Rezervările pentru Hackathon se închid cu două zile înainte de eveniment.
      Calculezi data închiderii.
@@ -204,7 +207,6 @@ const startSec8 = 1796457600;
      meargă înapoi. */
 
 console.log("--- Exercițiul 9 ---");
-
 
 /* ===== Exercițiul 10 · GHIDAT · 4 min · Numele evenimentului, curățat =====
    CE FACI: Utilizatorul a scris numele evenimentului cu spații în plus. Îl cureți, ca să-l
@@ -235,7 +237,6 @@ console.log("--- Exercițiul 9 ---");
 console.log("--- Exercițiul 10 ---");
 const scris10 = "  Workshop CSS  ";
 
-
 /* ===== Exercițiul 11 · GHIDAT · 3 min · Căutarea în lista de evenimente =====
    CE FACI: Utilizatorul caută un eveniment în Campus Hub. Afișezi doar numele care conțin
      ce a scris.
@@ -262,7 +263,6 @@ console.log("--- Exercițiul 11 ---");
 const nume11 = ["Hackathon", "Workshop CSS", "Meetup", "Workshop JS"];
 const scris11 = "  WorkShop ";
 
-
 /* ===== Exercițiul 12 · GHIDAT · 4 min · Cardul evenimentului, cu template literal =====
    CE FACI: Construiești fraza de pe cardul unui eveniment în două feluri: cu +, apoi cu
      template literal.
@@ -288,7 +288,6 @@ const scris11 = "  WorkShop ";
 
 console.log("--- Exercițiul 12 ---");
 
-
 /* ===== Exercițiul 13 · SINGUR · 1 min · Cardul cu dată =====
    CE FACI: Aduni nume curățat, dată și template literal într-o singură frază pentru card.
    PAȘI:
@@ -309,7 +308,6 @@ console.log("--- Exercițiul 12 ---");
 console.log("--- Exercițiul 13 ---");
 const scris13 = "  Hackathon  ";
 const start13 = new Date(2026, 11, 5);
-
 
 /* ===== TEMĂ DE ACASĂ · Raportul evenimentului, ca funcție din clasă =====
    CE FACI: Clasa Eveniment primește o dată și o funcție raport(), iar pagina Campus Hub
