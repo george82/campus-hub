@@ -434,6 +434,17 @@ function comutaTema() {
 const butonTema = document.querySelector("#buton-tema");
 butonTema.addEventListener("click", comutaTema);
 
+const temaSistem = window.matchMedia("(prefers-color-scheme: dark)").matches
+  ? "intunecat"
+  : "luminos";
+const tema = localStorage.getItem("tema") ?? temaSistem;
+
+if (tema === "intunecat") {
+  document.body.classList.add("intunecat");
+} else {
+  document.body.classList.remove("intunecat");
+}
+
 /* ===== TEMĂ DE ACASĂ · Campus Hub își amintește rezervările =====
    CE FACI: Pagina ține minte, cât timp tab-ul e deschis, ultimul eveniment rezervat, iar în
      browser ține un jurnal al tuturor rezervărilor.
