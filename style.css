@@ -1,73 +1,117 @@
+:root {
+    --fundal: #f8fafc;
+    --text: #333333;
+    --text-secundar: #475569;
+    --suprafata: #ffffff;
+    --suprafata-secundara: #f1f5f9;
+    --bordura: #e2e8f0;
+}
+
+body.intunecat {
+    --fundal: #111827;
+    --text: #f9fafb;
+    --text-secundar: #cbd5e1;
+    --suprafata: #1f2937;
+    --suprafata-secundara: #374151;
+    --bordura: #4b5563;
+}
+
+body {
+    color: var(--text);
+    background-color: var(--fundal);
+}
+
+.header,
+.card {
+    background-color: var(--suprafata);
+    border-color: var(--bordura);
+}
+
+.signup-form {
+    background-color: var(--suprafata-secundara);
+}
+
+.evenimente h2,
+.card h3 {
+    color: var(--text);
+}
+
+#descriere,
+.card p {
+    color: var(--text-secundar);
+}
+
+
 /* Stiluri Generale */
 body {
-  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
-  color: #333333;
-  background-color: #f8fafc;
-  margin: 0;
-  padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    background-color: #f8fafc;
+    margin: 0;
+    padding: 0;
 }
 
 /* Header & Navigare */
 .header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #ffffff;
-  padding: 16px 40px;
-  border-bottom: 1px solid #e2e8f0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 16px 40px;
+    border-bottom: 1px solid #e2e8f0;
 
-  position: sticky;
-  top: 0;
-  z-index: 10;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .logo {
-  font-size: 20px;
-  font-weight: 700;
-  color: #2563eb;
+    font-size: 20px;
+    font-weight: 700;
+    color: #2563eb;
 }
 
 .nav-list {
-  display: flex;
-  gap: 20px;
-  align-items: center;
+    display: flex;
+    gap: 20px;
+    align-items: center;
 }
 
 .nav-list a {
-  color: #475569;
-  font-size: 15px;
-  font-weight: 500;
+    color: #475569;
+    font-size: 15px;
+    font-weight: 500;
 }
 
 a {
-  color: #2563eb;
+    color: #2563eb;
 }
 
 /* Secțiuni și Separatore */
 section {
-  padding: 30px 40px;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+    padding: 30px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .separator {
-  border: 0;
-  border-top: 1px solid #e2e8f0;
-  margin: 20px 40px;
+    border: 0;
+    border-top: 1px solid #e2e8f0;
+    margin: 20px 40px;
 }
 
 /* Secțiunea Hero / Principală */
 .hero-section {
-  background-color: #ffffff;
-  border-bottom: 1px solid #e2e8f0;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e2e8f0;
 }
 
 .hero-title {
-  font-size: 2rem;
-  font-weight: 700;
-  color: #1e293b;
-  margin: 10px 0;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #1e293b;
+    margin: 10px 0;
 }
 
 /* Diferența dintre pseudo-clasă și pseudo-element:
@@ -78,262 +122,262 @@ section {
 
 /* Pseudo-clasă: la hover se schimbă culoarea */
 .hero-title:hover {
-  color: #2563eb;
+    color: #2563eb;
 }
 
 /* Pseudo-element: emoji după titlu */
 .hero-title::after {
-  content: " 🎓";
+    content: " 🎓";
 }
 
 .hero-subtitle {
-  font-size: 1.125rem;
-  text-align: center;
-  font-weight: 400;
-  color: #64748b;
-  margin: 0 0 20px 0;
+    font-size: 1.125rem;
+    text-align: center;
+    font-weight: 400;
+    color: #64748b;
+    margin: 0 0 20px 0;
 }
 
 .hero-img {
-  width: 250px;
-  max-width: 100%;
-  border-radius: 12px;
-  margin: 15px 0;
+    width: 250px;
+    max-width: 100%;
+    border-radius: 12px;
+    margin: 15px 0;
 
-  top: 100px;
+    top: 100px;
 }
 
 .btn-link {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background-color: #eff6ff;
-  color: #2563eb;
-  padding: 10px 20px;
-  border-radius: 8px;
-  font-weight: 600;
-  margin: 15px 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #eff6ff;
+    color: #2563eb;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    margin: 15px 0;
 }
 
 /* Liste de informații */
 .info-list {
-  display: flex;
-  gap: 25px;
-  padding: 0;
-  margin: 20px 0;
+    display: flex;
+    gap: 25px;
+    padding: 0;
+    margin: 20px 0;
 }
 
 .info-list li {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  color: #475569;
-  font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #475569;
+    font-weight: 500;
 }
 
 /* Formular înscriere */
 .signup-form {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  background-color: #f1f5f9;
-  padding: 16px 24px;
-  border-radius: 10px;
-  margin: 20px 0;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #f1f5f9;
+    padding: 16px 24px;
+    border-radius: 10px;
+    margin: 20px 0;
 }
 
 .form-label {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 600;
-  color: #334155;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: #334155;
 }
 
 .form-input {
-  padding: 8px 12px;
-  border: 1px solid #cbd5e1;
-  border-radius: 6px;
-  font-size: 14px;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 14px;
 }
 
 .btn-submit {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  background-color: #2563eb;
-  color: #ffffff;
-  border: none;
-  padding: 9px 18px;
-  border-radius: 6px;
-  font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    border: none;
+    padding: 9px 18px;
+    border-radius: 6px;
+    font-weight: 600;
 }
 
 /* Tabel */
 .schedule-table {
-  border-collapse: collapse;
-  margin: 20px 0;
-  width: 100%;
-  max-width: 300px;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 8px;
+    border-collapse: collapse;
+    margin: 20px 0;
+    width: 100%;
+    max-width: 300px;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
 }
 
 .schedule-table th {
-  background-color: #f8fafc;
-  color: #475569;
-  font-weight: 600;
-  padding: 12px;
-  border-bottom: 1px solid #e2e8f0;
+    background-color: #f8fafc;
+    color: #475569;
+    font-weight: 600;
+    padding: 12px;
+    border-bottom: 1px solid #e2e8f0;
 }
 
 .schedule-table td {
-  padding: 12px;
-  color: #334155;
-  border-bottom: 1px solid #f1f5f9;
+    padding: 12px;
+    color: #334155;
+    border-bottom: 1px solid #f1f5f9;
 }
 
 /* Carduri Evenimente */
 .evenimente h2,
 .resources-section h2 {
-  font-size: 24px;
-  color: #0f172a;
-  margin-bottom: 20px;
+    font-size: 24px;
+    color: #0f172a;
+    margin-bottom: 20px;
 }
 
 .card-container {
-  display: flex;
-  gap: 20px;
-  justify-content: center;
-  position: relative;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    position: relative;
 }
 
 .card {
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 10px;
-  padding: 20px;
-  width: 200px;
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  position: relative;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 20px;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: relative;
 }
 
 /* Tema sesiunii 7: transition pe .card (nu pe :hover), ca să meargă și la întoarcere */
 .card {
-  transition:
-    box-shadow 0.3s ease,
-    top 0.3s ease;
+    transition:
+        box-shadow 0.3s ease,
+        top 0.3s ease;
 }
 
 .card:hover {
-  position: relative;
-  top: -14px;
-  box-shadow: 0 10px 24px blue;
+    position: relative;
+    top: -14px;
+    box-shadow: 0 10px 24px blue;
 }
 
 #card-active {
-  background-color: #1ef23a;
-  right: 14px;
-  z-index: 3;
+    background-color: #1ef23a;
+    right: 14px;
+    z-index: 3;
 }
 
 .card-nou {
-  color: white;
-  padding: 2px 4px;
-  border-radius: 5px;
-  background-color: #fc397d;
+    color: white;
+    padding: 2px 4px;
+    border-radius: 5px;
+    background-color: #fc397d;
 
-  position: absolute;
-  right: -5px;
-  z-index: 2;
-  /* top: -5; */
+    position: absolute;
+    right: -5px;
+    z-index: 2;
+    /* top: -5; */
 }
 
 /* .card */
 
 .card h3 {
-  margin: 0;
-  font-size: 18px;
-  color: #1e293b;
-  display: flex;
-  align-items: center;
-  gap: 8px;
+    margin: 0;
+    font-size: 18px;
+    color: #1e293b;
+    display: flex;
+    align-items: center;
+    gap: 8px;
 }
 
 .card p {
-  margin: 0;
-  color: #64748b;
-  font-size: 14px;
+    margin: 0;
+    color: #64748b;
+    font-size: 14px;
 }
 
 .data {
-  color: #2563eb;
-  font-weight: 700;
+    color: #2563eb;
+    font-weight: 700;
 }
 
 /* Secțiunea Resurse */
 .resource-description {
-  color: #475569;
-  max-width: 600px;
-  margin-bottom: 15px;
+    color: #475569;
+    max-width: 600px;
+    margin-bottom: 15px;
 }
 
 code {
-  background-color: #e2e8f0;
-  padding: 2px 6px;
-  border-radius: 4px;
-  font-size: 14px;
+    background-color: #e2e8f0;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 14px;
 }
 
 .resources-list {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin-bottom: 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 25px;
 }
 
 .resources-list li {
-  color: #334155;
+    color: #334155;
 }
 
 .video-embed {
-  width: 100%;
-  max-width: 560px;
-  height: auto;
-  aspect-ratio: 16 / 9;
-  border-radius: 12px;
-  border: 1px solid #e2e8f0;
+    width: 100%;
+    max-width: 560px;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
 }
 
 /* Footer */
 .footer {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #ffffff;
-  padding: 20px 40px;
-  border-top: 1px solid #e2e8f0;
-  color: #64748b;
-  font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #ffffff;
+    padding: 20px 40px;
+    border-top: 1px solid #e2e8f0;
+    color: #64748b;
+    font-size: 14px;
 }
 
 .footer-links {
-  display: flex;
-  gap: 16px;
+    display: flex;
+    gap: 16px;
 }
 
 .footer-links a {
-  color: #64748b;
-  font-weight: 500;
+    color: #64748b;
+    font-weight: 500;
 }
 
 .chat-wid {
-  position: fixed;
-  right: 50px;
-  bottom: 50px;
+    position: fixed;
+    right: 50px;
+    bottom: 50px;
 }
 
 /* min-width =  */
@@ -341,68 +385,68 @@ code {
 /* max-width = de la 0 pana la max */
 
 @media (max-width: 768px) {
-  .header {
-    padding: 12px 20px;
-  }
+    .header {
+        padding: 12px 20px;
+    }
 
-  .nav-list {
-    gap: 12px;
-  }
+    .nav-list {
+        gap: 12px;
+    }
 
-  section {
-    padding: 24px 20px;
-  }
+    section {
+        padding: 24px 20px;
+    }
 
-  .hero-title {
-    font-size: 1.5rem;
-    text-align: center;
-  }
+    .hero-title {
+        font-size: 1.5rem;
+        text-align: center;
+    }
 
-  .info-list {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 12px;
-  }
+    .info-list {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+    }
 
-  .signup-form {
-    flex-direction: column;
-    align-items: stretch;
-  }
+    .signup-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
 
-  .form-label {
-    flex-direction: column;
-    align-items: flex-start;
-  }
+    .form-label {
+        flex-direction: column;
+        align-items: flex-start;
+    }
 
-  .form-input,
-  .btn-submit {
-    box-sizing: border-box;
-    width: 100%;
-  }
+    .form-input,
+    .btn-submit {
+        box-sizing: border-box;
+        width: 100%;
+    }
 
-  .btn-submit {
-    justify-content: center;
-  }
+    .btn-submit {
+        justify-content: center;
+    }
 
-  .card-container {
-    flex-direction: column;
-    width: 100%;
-  }
+    .card-container {
+        flex-direction: column;
+        width: 100%;
+    }
 
-  .card {
-    width: 100%;
-    box-sizing: border-box;
-  }
+    .card {
+        width: 100%;
+        box-sizing: border-box;
+    }
 
-  .footer {
-    flex-direction: column;
-    gap: 12px;
-  }
+    .footer {
+        flex-direction: column;
+        gap: 12px;
+    }
 
-  .chat-wid {
-    right: 20px;
-    bottom: 20px;
-  }
+    .chat-wid {
+        right: 20px;
+        bottom: 20px;
+    }
 }
 
 /* ==========================================================================
@@ -411,22 +455,24 @@ code {
 
 /* Rânduri alternate în agenda evenimentului */
 .schedule-table tbody tr:nth-child(even) {
-  background-color: #f8fafc;
+    background-color: #f8fafc;
 }
 
 /* Badge-ul „Nou” pulsează (doar cel din card, nu și butonul de chat) */
 @keyframes pulse {
-  0% {
-    opacity: 1;
-  }
-  50% {
-    opacity: 0.4;
-  }
-  100% {
-    opacity: 1;
-  }
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.4;
+    }
+
+    100% {
+        opacity: 1;
+    }
 }
 
 .card .card-nou {
-  animation: pulse 1.5s ease infinite;
+    animation: pulse 1.5s ease infinite;
 }
