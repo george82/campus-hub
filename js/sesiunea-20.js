@@ -30,17 +30,21 @@
 
 console.log("--- Exercițiul 1 ---");
 
-class Eveniment {
-  constructor(nume, locuri, pret) {
-    this.nume = nume;
-    this.locuri = locuri;
-    this.pret = pret;
-  }
-}
-const hack = new Eveniment("Hackathon", 20, 90);
-console.log("Eveniment: " + hack.nume);
-console.log("Locuri: " + hack.locuri);
-console.log("Pret: " + hack.pret);
+// class Eveniment {
+//   constructor(nume, locuri, pret) {
+//     this.nume = nume;
+//     this.locuri = locuri;
+//     this.pret = pret;
+//   }
+
+//   afiseaza() {
+//     console.log(this.nume + ": " + this.locuri + " locuri");
+//   }
+// }
+// const hack = new Eveniment("Hackathon", 20, 90);
+// console.log("Eveniment: " + hack.nume);
+// console.log("Locuri: " + hack.locuri);
+// console.log("Pret: " + hack.pret);
 
 /* ===== Exercițiul 2 · SINGUR · 3 min · Clasa Resursa =====
    CE FACI: Campus Hub are și resurse (articole, pdf-uri). Scrie singur o clasă pentru ele.
@@ -60,6 +64,17 @@ console.log("Pret: " + hack.pret);
 
 console.log("--- Exercițiul 2 ---");
 
+class Resursa {
+  constructor(titlu, tip) {
+    this.titlu = titlu;
+    this.tip = tip;
+  }
+}
+const ghid2 = new Resursa("Ghid CSS", "articol");
+console.log(ghid2.titlu + ": " + ghid2.tip);
+const cheatSheet2 = new Resursa("Cheat sheet Git", "pdf");
+console.log(cheatSheet2.titlu + ": " + cheatSheet2.tip);
+
 /* ===== Exercițiul 3 · GHIDAT · 5 min · Prima funcție din clasă: afiseaza() =====
    CE FACI: Un obiect știe și să facă lucruri. Îl înveți să se afișeze singur, cu o funcție.
    PAȘI:
@@ -78,6 +93,9 @@ console.log("--- Exercițiul 2 ---");
 
 console.log("--- Exercițiul 3 ---");
 
+// const workshop3 = new Eveniment("Workshop CSS", 30, 40);
+// workshop3.afiseaza();
+
 /* ===== Exercițiul 4 · SINGUR · 1 min · Funcția rezerva() =====
    CE FACI: Adaugă a doua funcție în clasă, cea care scade un loc.
    PAȘI:
@@ -94,6 +112,18 @@ console.log("--- Exercițiul 3 ---");
      locuri în afara clasei și dă eroare. */
 
 console.log("--- Exercițiul 4 ---");
+
+// class Eveniment {
+//   constructor(nume, locuri, pret) {
+//     this.nume = nume;
+//     this.locuri = locuri;
+//     this.pret = pret;
+//   }
+// }
+// const meetup4 = new Eveniment("Meetup", 35, 0);
+// meetup4.rezerva();
+// meetup4.rezerva();
+// meetup4.afiseaza();
 
 /* ===== Exercițiul 5 · SINGUR · 3 min · Funcția incearcaRezervare() =====
    CE FACI: O funcție poate și decide: rezervă doar dacă mai sunt locuri.
@@ -113,6 +143,26 @@ console.log("--- Exercițiul 4 ---");
      funcție, iar datele obiectului se citesc mereu cu this. */
 
 console.log("--- Exercițiul 5 ---");
+
+class Eveniment {
+  constructor(nume, locuri, pret) {
+    this.nume = nume;
+    this.locuri = locuri;
+    this.pret = pret;
+  }
+
+  incearcaRezervare() {
+    if (this.locuri > 0) {
+      this.locuri = this.locuri - 1;
+      console.log("Rezervat: " + this.nume);
+    } else {
+      console.log("Plin: " + this.nume);
+    }
+  }
+}
+const gala5 = new Eveniment("Gala", 1, 120);
+gala5.incearcaRezervare();
+gala5.incearcaRezervare();
 
 /* ===== Exercițiul 6 · GHIDAT · 5 min · Funcție cu parametru și return: total() =====
    CE FACI: O funcție din clasă poate primi o valoare și poate întoarce un rezultat, ca
@@ -163,6 +213,13 @@ console.log("--- Exercițiul 6 ---");
 
 console.log("--- Exercițiul 7 ---");
 
+const hack7 = new Date(2026, 11, 5, 10, 0);
+console.log("Anul: " + hack7.getFullYear());
+console.log("Luna: " + (hack7.getMonth() + 1));
+console.log("Ziua: " + hack7.getDate());
+console.log("Ora: " + hack7.getHours());
+console.log("Data: " + hack7.toLocaleDateString("ro-RO"));
+
 /* ===== Exercițiul 8 · SINGUR · 1 min · Ora de start de la server =====
    CE FACI: Serverul Campus Hub trimite startul Workshop-ului ca număr de secunde. Îl faci
      oră.
@@ -186,6 +243,9 @@ console.log("--- Exercițiul 7 ---");
 console.log("--- Exercițiul 8 ---");
 const startSec8 = 1796457600;
 
+const start8 = new Date(startSec8 * 1000);
+console.log("Start: " + start8.toLocaleTimeString("ro-RO"));
+
 /* ===== Exercițiul 9 · SINGUR · 1 min · Rezervări până cu 2 zile înainte =====
    CE FACI: Rezervările pentru Hackathon se închid cu două zile înainte de eveniment.
      Calculezi data închiderii.
@@ -207,6 +267,10 @@ const startSec8 = 1796457600;
      meargă înapoi. */
 
 console.log("--- Exercițiul 9 ---");
+
+const inchidere9 = new Date(2026, 11, 5);
+inchidere9.setDate(inchidere9.getDate() - 2);
+console.log("Rezervări până pe: " + inchidere9.toLocaleDateString("ro-RO"));
 
 /* ===== Exercițiul 10 · GHIDAT · 4 min · Numele evenimentului, curățat =====
    CE FACI: Utilizatorul a scris numele evenimentului cu spații în plus. Îl cureți, ca să-l
@@ -236,6 +300,13 @@ console.log("--- Exercițiul 9 ---");
 
 console.log("--- Exercițiul 10 ---");
 const scris10 = "  Workshop CSS  ";
+
+const curat10 = scris10.trim();
+console.log(curat10);
+console.log(curat10.toUpperCase());
+console.log(curat10.toLowerCase());
+console.log(curat10.includes("CSS"));
+console.log(curat10.slice(0, 8));
 
 /* ===== Exercițiul 11 · GHIDAT · 3 min · Căutarea în lista de evenimente =====
    CE FACI: Utilizatorul caută un eveniment în Campus Hub. Afișezi doar numele care conțin
