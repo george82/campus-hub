@@ -334,6 +334,13 @@ console.log("--- Exercițiul 11 ---");
 const nume11 = ["Hackathon", "Workshop CSS", "Meetup", "Workshop JS"];
 const scris11 = "  WorkShop ";
 
+const cautare11 = scris11.trim().toLowerCase();
+nume11.forEach((nume) => {
+  if (nume.toLowerCase().includes(cautare11)) {
+    console.log(nume);
+  }
+});
+
 /* ===== Exercițiul 12 · GHIDAT · 4 min · Cardul evenimentului, cu template literal =====
    CE FACI: Construiești fraza de pe cardul unui eveniment în două feluri: cu +, apoi cu
      template literal.
@@ -359,6 +366,13 @@ const scris11 = "  WorkShop ";
 
 console.log("--- Exercițiul 12 ---");
 
+const nume12 = "Hackathon";
+const locuri12 = 20;
+const pret12 = 90;
+console.log(nume12 + ": " + locuri12 + " locuri, " + pret12 + " lei");
+console.log(`${nume12}: ${locuri12} locuri, ${pret12} lei`);
+console.log(`Total 2 bilete: ${pret12 * 2} lei`);
+
 /* ===== Exercițiul 13 · SINGUR · 1 min · Cardul cu dată =====
    CE FACI: Aduni nume curățat, dată și template literal într-o singură frază pentru card.
    PAȘI:
@@ -379,6 +393,10 @@ console.log("--- Exercițiul 12 ---");
 console.log("--- Exercițiul 13 ---");
 const scris13 = "  Hackathon  ";
 const start13 = new Date(2026, 11, 5);
+
+const nume13 = scris13.trim();
+const data13 = start13.toLocaleDateString("ro-RO");
+console.log(`${nume13} se ține pe ${data13}`);
 
 /* ===== TEMĂ DE ACASĂ · Raportul evenimentului, ca funcție din clasă =====
    CE FACI: Clasa Eveniment primește o dată și o funcție raport(), iar pagina Campus Hub
@@ -428,3 +446,21 @@ const start13 = new Date(2026, 11, 5);
      în funcție, datele obiectului se citesc mereu cu this. În cautare.js, alege un nume nou
      pentru variabilă (campCautare): camp există deja în scripturile paginii. Și uiți
      toLowerCase() la titlu: „Workshop CSS” nu conține „work” cu W mare. */
+
+const evenimenteTema = [
+  new Eveniment("Hackathon", 20, 90, new Date(2026, 11, 5)),
+  new Eveniment("Concert", 0, 35, new Date(2026, 11, 12)),
+];
+evenimenteTema.forEach((eveniment) => {
+  eveniment.raport();
+});
+
+const campCautare = document.querySelector("#cauta");
+campCautare.addEventListener("input", () => {
+  const text = campCautare.value.trim().toLowerCase();
+  document.querySelectorAll("h3").forEach((titlu) => {
+    if (titlu.textContent.toLowerCase().includes(text)) {
+      console.log(titlu.textContent);
+    }
+  });
+});
